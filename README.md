@@ -77,10 +77,6 @@ Installation
 
 Library Download
 
-Adafruit NeoPixel Library:
-
-https://github.com/adafruit/Adafruit_NeoPixel
-
 "Download ZIP" (https://github.com/adafruit/Adafruit_NeoPixel/archive/refs/heads/master.zip)
 
 Programming Setup
