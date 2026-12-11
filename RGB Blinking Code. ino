@@ -1,0 +1,54 @@
+#include <Adafruit_NeoPixel.h>
+
+#define RGB_LED_PIN 48
+#define NUM_LEDS 1
+
+Adafruit_NeoPixel led(NUM_LEDS, RGB_LED_PIN, NEO_GRB + NEO_KHZ800);
+
+void setup() {
+  led.begin();
+  led.setBrightness(50);
+  led.show();
+}
+
+void loop() {
+  // Red
+  led.setPixelColor(0, led.Color(255, 0, 0));
+  led.show();
+  delay(1000);
+
+  // Green
+  led.setPixelColor(0, led.Color(0, 255, 0));
+  led.show();
+  delay(1000);
+
+  // Blue
+  led.setPixelColor(0, led.Color(0, 0, 255));
+  led.show();
+  delay(1000);
+
+  // Yellow
+  led.setPixelColor(0, led.Color(255, 255, 0));
+  led.show();
+  delay(1000);
+
+  // Cyan
+  led.setPixelColor(0, led.Color(0, 255, 255));
+  led.show();
+  delay(1000);
+
+  // Magenta
+  led.setPixelColor(0, led.Color(255, 0, 255));
+  led.show();
+  delay(1000);
+
+  // White
+  led.setPixelColor(0, led.Color(255, 255, 255));
+  led.show();
+  delay(1000);
+
+  // Orange
+  led.setPixelColor(0, led.Color(255, 100, 0));
+  led.show();
+  delay(1000);
+}
